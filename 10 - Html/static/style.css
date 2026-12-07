@@ -1,0 +1,37 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.pagina-index {
+    background-image: url(./img/bg-index.webp);
+}
+
+.pagina-sobre {
+    background-image: url(./img/bg-1.jpg);
+}
+
+.pagina-servicos {
+    background-image: url(./img/bg-2.jpg);
+}
+/* MUDA SOMENTE O TÍTULO */
+h1 {
+    font-size: 40px;
+    font-family: Verdana;
+    color: blue;
+}
+
+/* MUDA SOMENTE O TEXTO NO PARÁGRAFO */
+p {
+    font-size: 14px;
+    color: red;
+}
